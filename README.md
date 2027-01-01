@@ -2,7 +2,7 @@
 
 **Privacy-Preserving Financial Verification with Explainable Income Reconciliation**
 
-Pure-Python full-stack project built with **FastAPI**, **Streamlit** (zero HTML, CSS, or JavaScript), **Supabase** (PostgreSQL + Private Storage), **PyMuPDF + PaddleOCR**, **Pandas + NumPy**, **Scikit-learn + Gemini API**, and **JWT / AES-256-GCM / SHA-256 / Ed25519**.
+Pure-Python full-stack project built with **FastAPI**, **Streamlit** , **Supabase** (PostgreSQL + Private Storage), **PyMuPDF + PaddleOCR**, **Pandas + NumPy**, **Scikit-learn + Gemini API**, and **JWT / AES-256-GCM / SHA-256 / Ed25519**.
 
 ---
 

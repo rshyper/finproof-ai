@@ -1,0 +1,6 @@
+# Optional full OCR stack for scanned PDFs/images (Python 3.10-3.13 Windows/Linux)
+# Install CPU PaddlePaddle first:
+#   pip install paddlepaddle -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+# Then:
+#   pip install -r requirements-ocr.txt
+paddleocr>=2.9.0

@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+frontend/.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated / temporary
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated demo PDFs (can be recreated anytime via scripts/generate_demo_data.py)
+demo_data/

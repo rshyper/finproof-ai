@@ -1,0 +1,4 @@
+# Streamlit Community Cloud frontend dependencies (Pure Python)
+streamlit>=1.41.0
+requests>=2.32.3
+pandas>=2.2.3
